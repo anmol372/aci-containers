@@ -118,7 +118,7 @@ jobs:
       CI_REHEARSAL: "1"
       CI_REHEARSAL_STREAM: ${{ needs.resolve.outputs.stream }}
       CI_REHEARSAL_RC_NUMBER: ${{ needs.resolve.outputs.rc-number }}
-      UPSTREAM_ID: a378a7d
+      UPSTREAM_ID: 81c2369
       TRAVIS_TAG: ${{ needs.resolve.outputs.release-tag }}
       TRAVIS_COMMIT: ${{ needs.resolve.outputs.source-sha }}
       TRAVIS_BUILD_NUMBER: ${{ github.run_number }}
